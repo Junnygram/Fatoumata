@@ -17,6 +17,7 @@ import { Linkedin } from "@/components/icons";
 import InteractiveValidation from "@/components/InteractiveValidation";
 import StatCounter from "@/components/StatCounter";
 import ContactForm from "@/components/ContactForm";
+import CredentialsSection from "@/components/CredentialsSection";
 
 export default function Home() {
   return (
@@ -45,6 +46,7 @@ export default function Home() {
             <a href="#stats" className="hover:text-white transition-colors">Impact</a>
             <a href="#project" className="hover:text-white transition-colors">Featured Project</a>
             <a href="#validation" className="hover:text-white transition-colors">Workflow</a>
+            <a href="#credentials" className="hover:text-white transition-colors">Documents</a>
             <a href="#contact" className="hover:text-white transition-colors">Contact</a>
           </nav>
           <div>
@@ -301,6 +303,11 @@ export default function Home() {
           <InteractiveValidation />
         </div>
       </section>
+
+      {/* Credentials Section */}
+      <div className="border-t border-zinc-900 bg-zinc-950/20 scroll-reveal">
+        <CredentialsSection />
+      </div>
 
       {/* Contact Section */}
       <section id="contact" className="border-t border-zinc-900 py-20 md:py-28 scroll-reveal">
