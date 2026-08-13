@@ -68,6 +68,17 @@ const documents: DocumentItem[] = [
     icon: FileText,
     badge: "Technical Thesis",
     badgeColor: "bg-emerald-500/10 text-emerald-400 border-emerald-500/20"
+  },
+  {
+    id: "case-project",
+    title: "Cloud Infrastructure Case Project",
+    issuer: "George Brown College",
+    date: "August 2026",
+    description: "Enterprise cloud network architecture case project detailing design, implementation strategies, and hybrid cloud telecom integrations.",
+    fileName: "/FatoumataNene.Diallo-Case%20Project.pdf",
+    icon: FileText,
+    badge: "Case Project",
+    badgeColor: "bg-amber-500/10 text-amber-400 border-amber-500/20"
   }
 ];
 
@@ -117,7 +128,9 @@ export default function CredentialsSection() {
           return (
             <div 
               key={doc.id}
-              className="group bg-zinc-900/30 border border-zinc-900 rounded-3xl p-6 flex flex-col justify-between hover:border-zinc-800 transition-all duration-300 relative overflow-hidden"
+              className={`group bg-zinc-900/30 border border-zinc-900 rounded-3xl p-6 flex flex-col justify-between hover:border-zinc-800 transition-all duration-300 relative overflow-hidden ${
+                doc.id === "case-project" ? "md:col-span-2 max-w-3xl w-full" : ""
+              }`}
             >
               {/* Dynamic Gradient background on hover */}
               <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/5 to-cyan-500/0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
